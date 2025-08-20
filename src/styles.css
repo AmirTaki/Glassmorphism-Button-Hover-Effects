@@ -12,3 +12,12 @@ body {
     min-height: 100vh;
     background: #350048;
 }
+
+
+.container {
+    width: 60px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    
+}
