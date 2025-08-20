@@ -51,6 +51,7 @@ body {
     text-decoration: none;
     overflow: hidden;
     transition: .5s;
+    backdrop-filter: blur(15px);
 }
 
 .container .btn:hover a  {
@@ -83,4 +84,13 @@ body {
     background: #f00;
     border-radius: 10px;
     transition: .5s;
+    transition-delay: 0;
+}
+
+.container .btn:hover::before{
+    bottom: 0;
+    height: 50%;
+    width: 80%;
+    border-radius: 30px;
+    transition-delay: .5s;
 }
